@@ -1,0 +1,8 @@
+dvc
+pandas
+sklearn
+numpy
+jupyter
+matplotlib
+numpy
+pandas
